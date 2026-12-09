@@ -42,9 +42,8 @@ public class dsa {
         while (true) {
 
             System.out.println("\n======================================");
-            System.out.println("              C-SYNC");
-            System.out.println(" Integrated Academic Tracking and");
-            System.out.println("     Study Support System");
+            System.out.println("              ATTENDRA");
+            System.out.println("    QR Attendance Management System");
             System.out.println("======================================");
 
             System.out.println("1. Login");
@@ -59,7 +58,7 @@ public class dsa {
 
             } else if (choice.equals("2")) {
 
-                System.out.println("Thank you for using C-Sync.");
+                System.out.println("Thank you for using ATTENDRA.");
                 break;
 
             } else {
@@ -1365,4 +1364,4 @@ public class dsa {
             size--;
         }
     }
-}
+                }
